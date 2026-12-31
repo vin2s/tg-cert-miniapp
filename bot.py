@@ -48,7 +48,7 @@ async def cmd_start(message: Message, command: CommandObject) -> None:
         ]
     )
     await message.answer(
-        "🎄 <b>С праздником!</b>\n\n"
+        "🎄 <b>С Новым годом, Доченька!</b>\n\n"
         "Тебе пришёл подарочный сертификат OZON ✨\n"
         "Нажми на кнопку ниже, чтобы открыть сюрприз!",
         parse_mode="HTML",
